@@ -1,0 +1,94 @@
+Build a modern, animated, responsive website inspired by xhelios-nsg.vercel.app. Use the same layout, fonts, transitions, and tab structure. The site should have three tabs: Home, POC, and About. Use Tailwind CSS and Next.js conventions. Do not include a logo.
+
+ Home Page
+Create five animated cards with hover effects and subtle transitions. Each card should have a clean title and short description. Use a grid layout with generous spacing and rounded corners. No logo.
+
+- 
+
+- Progressive Farmers
+Tech-savvy farmers seeking real-time, data-driven insights to optimize crop yield and farm efficiency.
+- Rural & Smallholder Farmers
+Farmers in remote areas who need accessible, offline, and language-friendly AI guidance for effective farm management.
+- Agronomists & Researchers
+Experts who require detailed field-level analytics, predictive insights, and customizable reports for advisory and research purposes.
+- Field Technicians & Extension Officers
+On-ground professionals who need quick alerts, actionable recommendations, and interactive visuals for efficient farm interventions.
+- Agricultural Departments & Policy Makers
+Organizations monitoring regional agriculture, needing aggregated data, risk models, and strategic insights for planning and policy decisions.
+Our Solution Section
+Create a vertical scroll section titled “OUR SOLUTION” with three main steps and five report cards. Each report card should alternate alignment (left/right) and leave space beside the text for an image placeholder. Use fade-in transitions and clean typography.
+
+Step 1: Seamless Login for Every Farmer
+Farmers access their field-level insights through a simple, secure login. Once logged in, the dashboard immediately presents an intuitive overview of your farm, combining real-time sensor data, satellite imagery, and AI-powered analysis.
+Step 2: Snapshots from Space – Precision at Your Fingertips
+Every visual on the dashboard is generated using satellite data from trusted sources like USGS and Copernicus. These high-resolution images are processed through advanced machine learning models to extract critical insights about your soil, crops, irrigation, and pest conditions.
+Step 3: Reports – Five Pillars of Actionable Insight
+Create five alternating sections with full content:
+
+📄 Soil Condition Report (Right Aligned)
+The soil report analyzes moisture, organic matter, minerals (Ca, P, K), texture, and pH/salinity to detect early stress conditions, and provides simple, color-coded recommendations to guide irrigation, fertilization, and soil health management.
+
+Leave space on the left side for an image placeholder.
+
+
+🌿 Crop Health Report (Left Aligned)
+The crop health report combines NDVI, EVI, Red Edge, chlorophyll, and reflectance indices along with structural features to monitor photosynthetic activity, detect hidden stress, track canopy vigor, and deliver early, color-coded insights for timely field action.
+
+Leave space on the right side for an image placeholder.
+
+
+🐛 Pest & Disease Control Report (Right Aligned)
+The pest and disease risk report integrates stress indices, canopy damage patterns, temporal anomalies, and texture analysis to identify early warning signs of infestations, highlight affected patches, and guide farmers with timely, zone-specific alerts for intervention.
+
+Leave space on the left side for an image placeholder.
+
+
+💧 Irrigation Cycle Report (Left Aligned)
+The irrigation cycle report combines soil moisture trends, evapotranspiration patterns, weather forecasts, and crop growth stage data to recommend optimal watering schedules, helping farmers avoid under- or over-irrigation while conserving water and sustaining crop health.
+
+Leave space on the right side for an image placeholder.
+
+
+🌦️ Climate & Advisory Report (Right Aligned)
+The climate & advisory report integrates real-time weather forecasts, temperature and rainfall patterns, and seasonal anomalies with crop growth models to provide farmers with timely alerts and adaptive recommendations, ensuring better preparedness for heat, drought, or pest-conducive conditions.
+
+Leave space on the left side for an image placeholder.
+POC Tab
+Create a full-width section titled “Proof of Concept” with a placeholder for a video. Use a centered layout with a dark background and light text. Include a short caption: “Watch how our system bridges space and soil.”
+
+
+👥 About Tab
+Create a clean, scrollable section titled “About Us” with the following content. Use a two-column layout: left for text, right for team cards. Use soft transitions and modern fonts.
+
+About Us Text (Left Column)
+We are a team of innovators from Chennai Institute of Technology, united by the belief that satellites in the sky and sensors in the soil can revolutionize farming for every farmer.
+
+With expertise split across hardware engineering and software intelligence, we’ve built a system that connects space technology with ground reality — transforming raw data into simple, actionable insights that farmers can trust.
+
+Our platform integrates hyperspectral satellite imagery (Landsat, Sentinel-2, Indian Pines) with IoT sensor data from the field. Using AI and machine learning, we detect early signs of crop stress, soil degradation, and pest outbreaks — delivering timely alerts, advisories, and visual maps directly to the farmer’s hands.
+
+🌱 “We are not just building a project; we are building a bridge between farmers and the future of sustainable agriculture.”
+
+Team Cards (Right Column)
+Create animated cards for each team member with emoji, name, year, and role. Use a grid layout with hover effects.
+
+- 👨‍🎓 Arun Kumar – 3rd Year
+Sensor Integration & Field Data Collection Lead
+- 👨‍🎓 Harini K – 3rd Year
+IoT Deployment & Reliability Engineer
+- 👩‍🎓 Malini Sharmishra – 3rd Year
+Satellite Data Processing & ML Model Lead
+- 👩‍🎓 Priyadarshini R – 2nd Year
+Backend Developer & Interactive Satellite Map Designer
+- 👨‍🎓 Elangovan – 3rd Year
+Frontend Engineer & Satellite API Integrator
+- 👨‍🎓 Supriya RL – 3rd Year
+Cloud Architect & Data Fusion Specialist
+
+🧩 Design & Interaction Notes
+- Use the same font and spacing as xhelios-nsg.vercel.app
+- Apply smooth scroll animations and hover transitions
+- Use a clean, minimal color palette (white, green accents, soft grays)
+- Ensure mobile responsiveness and accessibility
+- Do not include a logo or navbar icon
+- Keep layout modular for future expansion
